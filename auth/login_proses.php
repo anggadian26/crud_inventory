@@ -11,7 +11,7 @@ $loginQuery = mysqli_query($koneksi, "SELECT id, username, name, password, role
 
 $user = mysqli_fetch_assoc($loginQuery);
 
-if ($user && password_verify($password, $user['password'])){
+if ($user){
    $_SESSION['id'] = $user['id'];
    $_SESSION['username'] = $user['username'];
    

@@ -55,15 +55,15 @@ if (isset($_SESSION['id'])) {
             }
             ?>
             
-            <form action="proses.php" method="POST">
+            <form action="login_proses.php" method="POST">
                 <div class="mb-3">
-                    <label for="nameInput" class="form-label">Name User</label>
-                    <input type="text" class="form-control" name="user" id="user" placeholder="Masukkan nama user" required>
+                    <label for="nameInput" class="form-label">Username</label>
+                    <input type="text" class="form-control" name="username" id="username" placeholder="Masukkan nama user" required>
                 </div>
                 
                 <div class="mb-3">
                     <label for="passwordInput" class="form-label">Password</label>
-                    <input type="password" class="form-control" name="pass" id="passwordInput" placeholder="Masukkan password" required>
+                    <input type="password" class="form-control" name="password" id="passwordInput" placeholder="Masukkan password" required>
                 </div>
                 
                 <div class="d-grid">
