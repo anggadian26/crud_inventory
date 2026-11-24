@@ -28,6 +28,11 @@ include_once __DIR__ . "/../config/config.php";
             </a>
          </li>
          <li>
+            <a href="<?= BASE_URL; ?>kategori/kategori.php" class="nav-link text-white <?= ($activePage == 'kategori') ? 'active' : ''; ?>" data-page="kategori">
+               <i class="bi bi-box-seam me-2"></i> Data Kategori
+            </a>
+         </li>
+         <li>
             <a href="<?= BASE_URL; ?>brand/brand.php" class="nav-link text-white <?= ($activePage == 'brand') ? 'active' : ''; ?>" data-page="brand">
                <i class="bi bi-box-seam me-2"></i> Data Brand
             </a>
