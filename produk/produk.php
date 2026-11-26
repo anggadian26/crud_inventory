@@ -73,10 +73,10 @@ $activePage = 'produk';
                            <td><?= $row['nama_brand'] ?></td>
                            <td><?= $row['stok'] ?></td>
                            <td class="text-center">
-                              <a href="edit-kategori.php?id=<?= $row['id'] ?>" class="btn btn-sm btn-warning text-white" title="Edit">
+                              <a href="edit-produk.php?id=<?= $row['id'] ?>" class="btn btn-sm btn-warning text-white" title="Edit">
                                  <i class="bi bi-pencil-square"></i>
                               </a>
-                              <a href="hapus-kategori.php?id=<?= $row['id'] ?>" class="btn btn-sm btn-danger" title="Hapus" onclick="return confirm('Yakin ingin menghapus kategori ini?')">
+                              <a href="hapus-produk.php?id=<?= $row['id'] ?>" class="btn btn-sm btn-danger" title="Hapus" onclick="return confirm('Yakin ingin menghapus kategori ini?')">
                                  <i class="bi bi-trash"></i>
                               </a>
                            </td>

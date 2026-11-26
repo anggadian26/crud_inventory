@@ -11,7 +11,7 @@ if (empty($_SESSION['id']) OR empty($_SESSION['username'])) {
    $queryBrand = mysqli_query($koneksi,"SELECT id, nama_brand FROM brand");
 }
 // active sidebar
-$activePage = 'kategori';
+$activePage = 'produk';
 
 ?>
 
