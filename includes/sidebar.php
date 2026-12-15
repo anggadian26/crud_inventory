@@ -24,7 +24,7 @@ include_once __DIR__ . "/../config/config.php";
          </li>
          <li>
             <a href="<?= BASE_URL; ?>produk/produk.php" class="nav-link text-white <?= ($activePage == 'produk') ? 'active' : ''; ?>" data-page="produk">
-               <i class="bi bi-box-seam me-2"></i> Fitur Produk
+               <i class="bi bi-box-seam me-2"></i> Data Produk
             </a>
          </li>
          <li>
@@ -35,11 +35,6 @@ include_once __DIR__ . "/../config/config.php";
          <li>
             <a href="<?= BASE_URL; ?>brand/brand.php" class="nav-link text-white <?= ($activePage == 'brand') ? 'active' : ''; ?>" data-page="brand">
                <i class="bi bi-box-seam me-2"></i> Data Brand
-            </a>
-         </li>
-         <li>
-            <a href="<?= BASE_URL; ?>laporan/laporan.php" class="nav-link text-white <?= ($activePage == 'laporan') ? 'active' : ''; ?>" data-page="laporan">
-               <i class="bi bi-file-earmark-bar-graph me-2"></i> Fitur Laporan
             </a>
          </li>
       </ul>

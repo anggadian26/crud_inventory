@@ -27,7 +27,7 @@ $activePage = 'index';
       <?php include 'includes/sidebar.php' ?>
 
       <main class="flex-grow-1 p-4">
-         <h2>Halaman Fitur Produk</h2>
+         <h2>Halaman Dashboard</h2>
          <a href="auth/logout.php" class="btn btn-danger">Log Out</a>
       </main>
    </div>
